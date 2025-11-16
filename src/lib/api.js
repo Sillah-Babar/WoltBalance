@@ -1,7 +1,7 @@
 // API service for money saver and healthy recommendations
 // Backend server should be running on the configured API_BASE_URL
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://flask-api-485850269158.europe-north1.run.app'
 
 export async function getMoneySaverRecommendations(cartItems) {
   try {
